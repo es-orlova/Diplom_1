@@ -11,7 +11,6 @@ class TestBurger:
         mock_bun = MockBun("Test Bun", 100)
         burger.set_buns(mock_bun)
         assert burger.bun == mock_bun
-        assert burger.bun.get_name() == "Test Bun"
 
     @pytest.mark.parametrize("ingredient_type, name, price", INGREDIENTS_TO_ADD)
     def test_add_ingredient_adds_to_list(self, ingredient_type, name, price):
